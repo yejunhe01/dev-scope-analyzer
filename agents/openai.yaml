@@ -1,0 +1,7 @@
+interface:
+  display_name: "开发范围分析"
+  short_description: "快速分析新需求或增量需求涉及的开发范围、影响、依赖和待确认事项"
+  default_prompt: "Use $dev-scope-analyzer to identify what this requirement needs, what it affects, and what remains uncertain."
+
+policy:
+  allow_implicit_invocation: true
